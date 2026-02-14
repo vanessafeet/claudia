@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bono de San Valentín</title>
+
+<style>
+*{
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+
+    background-image: url("https://img.freepik.com/fotos-premium/fondo-decoraciones-dia-tarjetas-dia-san-valentin-vision-superior_1921-807.jpg?semt=ais_hybrid&w=740&q=80"); /* cambia por tu imagen */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 15px;
+}
+
+.container {
+    background: rgba(255,255,255,0.92);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+    width: 100%;
+    max-width: 520px;
+    text-align: center;
+}
+
+h1 {
+    color: #d6336c;
+    margin-bottom: 15px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+td:first-child {
+    font-weight: bold;
+    color: #555;
+    width: 45%;
+    text-align: left;
+}
+
+td:last-child {
+    text-align: left;
+}
+
+.btn {
+    margin-top: 18px;
+    padding: 12px 18px;
+    border: none;
+    background: #d6336c;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    width: 100%;
+    max-width: 200px;
+}
+
+.btn:hover {
+    background: #b02a5b;
+}
+
+/* Responsive */
+@media (max-width:600px){
+    h1{font-size:18px;}
+    td{font-size:14px;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🎁 Bono de San Valentín</h1>
+
+    <table>
+        <tr>
+            <td>Beneficiaria:</td>
+            <td id="beneficiaria"></td>
+        </tr>
+        <tr>
+            <td>Remitente:</td>
+            <td id="remitente"></td>
+        </tr>
+        <tr>
+            <td>Regalo:</td>
+            <td id="regalo"></td>
+        </tr>
+        <tr>
+            <td>Hora:</td>
+            <td id="hora"></td>
+        </tr>
+        <tr>
+            <td>Método:</td>
+            <td id="metodo"></td>
+        </tr>
+        <tr>
+            <td>Fecha:</td>
+            <td id="fecha"></td>
+        </tr>
+    </table>
+
+    <button class="btn" onclick="window.print()">Imprimir</button>
+
+</div>
+
+<script>
+const datos = {
+    beneficiaria: "Claudia Angélica Estrada Vanegas",
+    remitente: "Mike Rosales",
+    regalo: "Bono de San Valentín",
+    hora: "4:00 PM",
+    metodo: "Western Union",
+    fecha: "26 de febrero de 2026"
+};
+
+document.getElementById("beneficiaria").textContent = datos.beneficiaria;
+document.getElementById("remitente").textContent = datos.remitente;
+document.getElementById("regalo").textContent = datos.regalo;
+document.getElementById("hora").textContent = datos.hora;
+document.getElementById("metodo").textContent = datos.metodo;
+document.getElementById("fecha").textContent = datos.fecha;
+</script>
+
+</body>
+</html>
