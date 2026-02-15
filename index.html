@@ -12,8 +12,7 @@
 
 body {
     font-family: Arial, sans-serif;
-
-    background-image: url("https://img.freepik.com/fotos-premium/fondo-decoraciones-dia-tarjetas-dia-san-valentin-vision-superior_1921-807.jpg?semt=ais_hybrid&w=740&q=80"); /* cambia por tu imagen */
+    background-image: url("https://img.freepik.com/fotos-premium/fondo-decoraciones-dia-tarjetas-dia-san-valentin-vision-superior_1921-807.jpg?semt=ais_hybrid&w=740&q=80");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -80,7 +79,6 @@ td:last-child {
     background: #b02a5b;
 }
 
-/* Responsive */
 @media (max-width:600px){
     h1{font-size:18px;}
     td{font-size:14px;}
@@ -108,6 +106,14 @@ td:last-child {
             <td id="regalo"></td>
         </tr>
         <tr>
+            <td>Monto:</td>
+            <td id="monto"></td>
+        </tr>
+        <tr>
+            <td>Destino:</td>
+            <td id="destino"></td>
+        </tr>
+        <tr>
             <td>Hora:</td>
             <td id="hora"></td>
         </tr>
@@ -130,6 +136,8 @@ const datos = {
     beneficiaria: "Claudia Angélica Estrada Vanegas",
     remitente: "Mike Rosales",
     regalo: "Bono de San Valentín",
+    monto: "USD 100.00",
+    destino: "San Salvador",
     hora: "4:00 PM",
     metodo: "Western Union",
     fecha: "26 de febrero de 2026"
@@ -138,6 +146,8 @@ const datos = {
 document.getElementById("beneficiaria").textContent = datos.beneficiaria;
 document.getElementById("remitente").textContent = datos.remitente;
 document.getElementById("regalo").textContent = datos.regalo;
+document.getElementById("monto").textContent = datos.monto;
+document.getElementById("destino").textContent = datos.destino;
 document.getElementById("hora").textContent = datos.hora;
 document.getElementById("metodo").textContent = datos.metodo;
 document.getElementById("fecha").textContent = datos.fecha;
